@@ -4,7 +4,7 @@
 
 Built for the hackathon problem statement **"AI-Based Waste Classification"**: people often struggle to identify the correct waste category for disposal.
 
-**Live demo:** [add your GitHub Pages link here]
+**Live demo:**  https://whimsydiksha.github.io/wastewise/
 **Demo video:** https://youtu.be/NaQkB9ymDMc
 
 ---
